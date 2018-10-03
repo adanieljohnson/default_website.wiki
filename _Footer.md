@@ -1,1 +1,1 @@
-Part of [The Adapa Project](http://www.adapaproject.org/portal/), and supported by [Teaching and Learning Collaborative of Wake Forest University](http://www.wfu.edu)
+Part of [The Adapa Project](http://www.adapaproject.org/portal/), and supported by [Teaching and Learning Collaborative of Wake Forest University](https://www.tlc.wfu.edu/)
